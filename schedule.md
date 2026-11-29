@@ -1,5 +1,5 @@
 1. Bienvenida
-2. J. Alfonso Leyva (PUJ) - "Über den Schrödinger: *un cortissimo panorama*"
+2. J. Alfonso Leyva (PUJ) - "Über Schrödinger: *Una brevissima panoramica*"
 3. Reinaldo Bernal (PUJ) - "Emergencia"
 4. Javier Alexander Cano Arango (PUJ & Universidad Colegio Mayor de Cundinamarca) - "La Función de Onda del Universo: Ecuación de Wheeler-DeWitt"
 5. Camilo A. Huertas-Archila (UD - FJC) - "Cuando la Biología, la Computación Cuántica y la IA se Encuentran: GA-QSVM"
