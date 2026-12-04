@@ -4,7 +4,7 @@
 4. Javier Alexander Cano Arango (PUJ & Universidad Colegio Mayor de Cundinamarca) - "La Función de Onda del Universo: Ecuación de Wheeler-DeWitt"
 5. Camilo A. Huertas-Archila (UD - FJC) - "Cuando la Biología, la Computación Cuántica y la IA se Encuentran: GA-QSVM"
 6. Alejandro Fonseca (UNAL - Sede Bogotá) - "Schrödinger y Correlaciones No-Locales"
-7. Jorge Cifuentes (Centro Javeriano de Oncología) - "Sobre el Entrelazamiento Cuántico y la Tomografía de Emisión de Positrones (PET)"
+7. Jorge Cifuentes (Centro Javeriano de Oncología) - "La física detrás de la imagen: Lo que sabemos y lo que aún podemos explorar, una mirada cuántica al presente y futuro del PET-CT"
 8. Adriana de Mendoza (PUJ) - "La Fotosíntesis Bajo la Mirada de la Biofísica Cuántica"
 9. José Luis Zamora (UD - FJC) - "Teoría de Wilson: Calculando Observables de Campos Cuánticos"
 10. Darío Egloff (Universidad Sergio Arboleda) - "Sobre el Gato de Schrödinger y Einselection de Zurich"
